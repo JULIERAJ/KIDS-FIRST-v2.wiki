@@ -1,3 +1,4 @@
+* **Present** - The team are working on revamping the project so it is easier to hand over to new members.
 * **JUL 2022** - KIDS FIRST resumes
 * **FEB - JUN 2022** - KIDS FIRST project on hold, the team moved their focus on another Client facing project.
 * **JAN 2022** - The team started focusing on fully completing the Child Info feature first, work in progress
